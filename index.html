@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đánh giá tín dụng khách hàng – fintech_sample</title>
+<style>
+:root { --nen:#f4f6fb; --chu:#1d2433; --phu:#667085; --vien:#e3e7ef;
+        --xs:#0e9f6e; --tot:#22b07d; --kha:#65c18c; --nguong:#e0a800; --rui_ro:#e5484d; --chinh:#3b5bdb; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--nen); color:var(--chu); }
+header { background:linear-gradient(120deg,#1e3a8a,#3b5bdb 60%,#0e9f6e); color:#fff; padding:32px 40px 72px; }
+header h1 { margin:0 0 6px; font-size:28px; }
+header p { margin:0; opacity:.85; }
+main { max-width:1180px; margin:-48px auto 40px; padding:0 20px; }
+.kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
+.kpi div { background:#fff; border-radius:14px; padding:18px 20px; box-shadow:0 4px 14px rgba(20,30,60,.08); }
+.kpi small { color:var(--phu); }
+.kpi b { display:block; font-size:30px; margin-top:4px; }
+.kpi .xanh b { color:var(--xs); }
+.khung { background:#fff; border-radius:14px; padding:20px 24px; margin-top:20px; box-shadow:0 4px 14px rgba(20,30,60,.08); }
+.khung h2 { margin:0 0 12px; font-size:18px; }
+.loc { display:flex; gap:8px; margin:24px 0 12px; flex-wrap:wrap; align-items:center; }
+.loc button { border:1px solid var(--vien); background:#fff; padding:8px 16px; border-radius:999px; cursor:pointer; font-size:14px; }
+.loc button.chon { background:var(--chinh); color:#fff; border-color:var(--chinh); }
+.luoi { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:18px; }
+.the { background:#fff; border-radius:16px; padding:18px 20px; border:1px solid var(--vien); transition:transform .15s, box-shadow .15s; }
+.the:hover { transform:translateY(-3px); box-shadow:0 10px 24px rgba(20,30,60,.12); }
+.the.dat { border:2px solid var(--xs); background:linear-gradient(180deg,#ecfdf5 0,#fff 90px); box-shadow:0 6px 18px rgba(14,159,110,.18); }
+.the.khong_dat { opacity:.78; }
+.dau { display:flex; align-items:center; gap:12px; }
+.avatar { width:44px; height:44px; border-radius:50%; display:grid; place-items:center; color:#fff; font-weight:700; font-size:18px; }
+.ten { flex:1; min-width:0; }
+.ten b { display:block; }
+.ten span { color:var(--phu); font-size:13px; }
+.diem b { font-size:30px; } .diem small { color:var(--phu); }
+.nhan { margin:10px 0 8px; display:flex; gap:8px; flex-wrap:wrap; }
+.hang { padding:3px 10px; border-radius:999px; font-size:12px; font-weight:600; color:#fff; }
+.huy_hieu { padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700; background:#fff3bf; color:#8a5a00; }
+.thanh { height:8px; background:#eef1f6; border-radius:99px; overflow:hidden; }
+.thanh i { display:block; height:100%; border-radius:99px; }
+dl { display:grid; grid-template-columns:90px 1fr; gap:4px 10px; font-size:14px; margin:14px 0; }
+dt { color:var(--phu); } dd { margin:0; }
+.nhan_xet { background:#f8f9fc; border-radius:10px; padding:10px 14px; font-size:14px; }
+.nhan_xet ul { margin:6px 0 0; padding-left:18px; }
+.nhan_xet li { margin:3px 0; }
+.canh_bao { margin-top:10px; background:#fff1f0; color:#b42318; border-radius:10px; padding:8px 12px; font-size:13px; }
+.xs { background:var(--xs); color:var(--xs); } .tot { background:var(--tot); color:var(--tot); }
+.kha { background:var(--kha); color:var(--kha); } .nguong { background:var(--nguong); color:var(--nguong); }
+.rui_ro { background:var(--rui_ro); color:var(--rui_ro); }
+.avatar.xs,.avatar.tot,.avatar.kha,.avatar.nguong,.avatar.rui_ro,.hang { color:#fff; }
+.diem.xs,.diem.tot,.diem.kha,.diem.nguong,.diem.rui_ro { background:none; }
+.bd { position:relative; padding:18px 0 4px; }
+.hang_bd { display:flex; align-items:center; gap:12px; margin:10px 0; }
+.nhan_bd { width:158px; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.ray { flex:1; height:22px; background:#eef1f6; border-radius:8px; overflow:hidden; }
+.ray i { display:block; height:100%; width:var(--w); border-radius:8px; animation:moc 1s ease-out; }
+@keyframes moc { from { width:0; } }
+.so_bd { width:38px; text-align:right; }
+.vach { position:absolute; top:0; bottom:0; border-left:2px dashed #1d2433; z-index:1; }
+.vach span { position:absolute; top:-6px; left:6px; font-size:12px; color:var(--phu); white-space:nowrap; }
+footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
+</style></head>
+<body>
+<header>
+  <h1>Đánh giá tín dụng khách hàng</h1>
+  <p>Schema <b>fintech_sample</b> · Ngưỡng: CREDIT_SCORE &gt; 5 · Cập nhật 21/12/2026</p>
+</header>
+<main>
+  <section class="kpi">
+    <div><small>Tổng khách hàng</small><b>6</b></div>
+    <div class="xanh"><small>Khách có điểm &gt; 5</small><b>3</b></div>
+    <div><small>Tỷ lệ đạt</small><b>50%</b></div>
+    <div><small>Điểm trung bình</small><b>6.2</b></div>
+    <div><small>Tổng số dư khách đạt</small><b style="font-size:22px">928,137 đ</b></div>
+  </section>
+
+  <section class="khung">
+    <h2>Điểm tín dụng từng khách hàng</h2>
+    <div class="bd">
+      <div class="vach" style="left:calc(170px + (100% - 220px) * 0.5)"><span>Ngưỡng 5</span></div>
+      <div class="hang_bd"><span class="nhan_bd">#3 chi.le</span><div class="ray"><i class="xs" style="--w:100%"></i></div><b class="so_bd">10</b></div><div class="hang_bd"><span class="nhan_bd">#1 an.nguyen</span><div class="ray"><i class="xs" style="--w:90%"></i></div><b class="so_bd">9</b></div><div class="hang_bd"><span class="nhan_bd">#2 binh.tran</span><div class="ray"><i class="tot" style="--w:80%"></i></div><b class="so_bd">8</b></div><div class="hang_bd"><span class="nhan_bd">#4 dung.pham</span><div class="ray"><i class="nguong" style="--w:50%"></i></div><b class="so_bd">5</b></div><div class="hang_bd"><span class="nhan_bd">#5 em.vo</span><div class="ray"><i class="rui_ro" style="--w:30%"></i></div><b class="so_bd">3</b></div><div class="hang_bd"><span class="nhan_bd">#6 teo</span><div class="ray"><i class="rui_ro" style="--w:20%"></i></div><b class="so_bd">2</b></div>
+    </div>
+  </section>
+
+  <div class="loc">
+    <button class="chon" data-loc="tat_ca">Tất cả (6)</button>
+    <button data-loc="dat">Điểm &gt; 5 (3)</button>
+    <button data-loc="khong_dat">Điểm ≤ 5 (3)</button>
+  </div>
+  <section class="luoi">
+        <article class="the dat" data-dat="1">
+          <div class="dau">
+            <div class="avatar xs">C</div>
+            <div class="ten">
+              <b>Khách #3 · chi.le</b>
+              <span>chi.le@gmail.com</span>
+            </div>
+            <div class="diem xs"><b>10</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang xs">Xuất sắc</span>
+            <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+          </div>
+          <div class="thanh"><i class="xs" style="width:100%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>Nữ</dd>
+            <dt>Ngày sinh</dt><dd>10/02/2001</dd>
+            <dt>Thu nhập</dt><dd>12,000,000 đ</dd>
+            <dt>Địa chỉ</dt><dd>Hải Châu, Đà Nẵng</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 12,000,000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 124,234 đ, trạng thái: pending.</li><li>Có tài khoản đang chờ duyệt.</li></ul></div>
+          
+        </article>
+        <article class="the dat" data-dat="1">
+          <div class="dau">
+            <div class="avatar xs">A</div>
+            <div class="ten">
+              <b>Khách #1 · an.nguyen</b>
+              <span>an.nguyen@gmail.com</span>
+            </div>
+            <div class="diem xs"><b>9</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang xs">Xuất sắc</span>
+            <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+          </div>
+          <div class="thanh"><i class="xs" style="width:90%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>Nữ</dd>
+            <dt>Ngày sinh</dt><dd>20/05/2004</dd>
+            <dt>Thu nhập</dt><dd>15,000,000 đ</dd>
+            <dt>Địa chỉ</dt><dd>Quận 1, TP.HCM</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 15,000,000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 678,903 đ, trạng thái: active.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: ngày đăng ký tài khoản trước ngày sinh</div>
+        </article>
+        <article class="the dat" data-dat="1">
+          <div class="dau">
+            <div class="avatar tot">B</div>
+            <div class="ten">
+              <b>Khách #2 · binh.tran</b>
+              <span>binh.tran@gmail.com</span>
+            </div>
+            <div class="diem tot"><b>8</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang tot">Tốt</span>
+            <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+          </div>
+          <div class="thanh"><i class="tot" style="width:80%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>Nam</dd>
+            <dt>Ngày sinh</dt><dd>15/08/1999</dd>
+            <dt>Thu nhập</dt><dd>25,000,000 đ</dd>
+            <dt>Địa chỉ</dt><dd>Cầu Giấy, Hà Nội</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Tín dụng tốt, đủ điều kiện duyệt vay thông thường.</li><li>Thu nhập 25,000,000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 125,000 đ, trạng thái: active.</li></ul></div>
+          
+        </article>
+        <article class="the khong_dat" data-dat="0">
+          <div class="dau">
+            <div class="avatar nguong">D</div>
+            <div class="ten">
+              <b>Khách #4 · dung.pham</b>
+              <span>dung.pham@gmail.com</span>
+            </div>
+            <div class="diem nguong"><b>5</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang nguong">Ngưỡng</span>
+            
+          </div>
+          <div class="thanh"><i class="nguong" style="width:50%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>Nam</dd>
+            <dt>Ngày sinh</dt><dd>30/11/1995</dd>
+            <dt>Thu nhập</dt><dd>40,000,000 đ</dd>
+            <dt>Địa chỉ</dt><dd>Ninh Kiều, Cần Thơ</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Đúng ngưỡng 5 điểm, chưa đạt yêu cầu &gt; 5; cần thêm hồ sơ chứng minh khả năng trả nợ.</li><li>Thu nhập 40,000,000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 1,234,556 đ, trạng thái: close.</li><li>Có tài khoản đã đóng – nên kiểm tra lý do.</li></ul></div>
+          
+        </article>
+        <article class="the khong_dat" data-dat="0">
+          <div class="dau">
+            <div class="avatar rui_ro">E</div>
+            <div class="ten">
+              <b>Khách #5 · em.vo</b>
+              <span>em.vo@gmail.com</span>
+            </div>
+            <div class="diem rui_ro"><b>3</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang rui_ro">Rủi ro</span>
+            
+          </div>
+          <div class="thanh"><i class="rui_ro" style="width:30%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>Nữ</dd>
+            <dt>Ngày sinh</dt><dd>07/07/2003</dd>
+            <dt>Thu nhập</dt><dd>9,000,000 đ</dd>
+            <dt>Địa chỉ</dt><dd>Thủ Đức, TP.HCM</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập 9,000,000 đ/tháng, khá thấp so với nghĩa vụ trả nợ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          
+        </article>
+        <article class="the khong_dat" data-dat="0">
+          <div class="dau">
+            <div class="avatar rui_ro">T</div>
+            <div class="ten">
+              <b>Khách #6 · teo</b>
+              <span>teo@gmail.com</span>
+            </div>
+            <div class="diem rui_ro"><b>2</b><small>/10</small></div>
+          </div>
+          <div class="nhan">
+            <span class="hang rui_ro">Rủi ro</span>
+            
+          </div>
+          <div class="thanh"><i class="rui_ro" style="width:20%"></i></div>
+          <dl>
+            <dt>Giới tính</dt><dd>NỮ</dd>
+            <dt>Ngày sinh</dt><dd>09/09/9882</dd>
+            <dt>Thu nhập</dt><dd>2,235,533,443 đ</dd>
+            <dt>Địa chỉ</dt><dd>phường an khánh</dd>
+          </dl>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập khai báo 2,235,533,443 đ/tháng, cao bất thường – cần xác minh chứng từ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</div>
+        </article></section>
+  <footer>Nhận xét được tạo tự động theo quy tắc (điểm, thu nhập, tài khoản, chất lượng dữ liệu) – chỉ mang tính tham khảo.</footer>
+</main>
+
+<script>
+document.querySelectorAll('.loc button').forEach(nut => nut.addEventListener('click', () => {
+  document.querySelectorAll('.loc button').forEach(b => b.classList.remove('chon'));
+  nut.classList.add('chon');
+  const loc = nut.dataset.loc;
+  document.querySelectorAll('.the').forEach(t => {
+    const dat = t.dataset.dat === '1';
+    t.style.display = loc === 'tat_ca' || (loc === 'dat') === dat ? '' : 'none';
+  });
+}));
+</script>
+</body></html>
