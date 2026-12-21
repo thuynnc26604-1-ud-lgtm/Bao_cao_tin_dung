@@ -57,12 +57,35 @@ dt { color:var(--phu); } dd { margin:0; }
 .so_bd { width:38px; text-align:right; }
 .vach { position:absolute; top:0; bottom:0; border-left:2px dashed #1d2433; z-index:1; }
 .vach span { position:absolute; top:-6px; left:6px; font-size:12px; color:var(--phu); white-space:nowrap; }
+.link_noel { color:#fff; font-weight:600; }
+.noel { margin-top:32px; border-radius:18px; padding:28px; color:#fff;
+        background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.12) 0 2px,transparent 3px) 0 0/40px 40px,
+                   linear-gradient(135deg,#9b1c31,#c2203b 55%,#14532d); }
+.noel_dau h2 { margin:6px 0; font-size:24px; }
+.noel_dau p { margin:0; opacity:.9; }
+.tuyet { letter-spacing:6px; opacity:.8; }
+.ql_luoi { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:18px; }
+.ql { background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); border-radius:14px; padding:14px 16px; }
+.ql b { font-size:16px; } .ql p { margin:6px 0 0; font-size:14px; line-height:1.5; }
+.qua { margin:16px 0 0; background:#fff3bf; color:#7a4a00; border-radius:10px; padding:10px 14px; font-weight:600; }
+.phu { color:var(--phu); margin:0 0 14px; font-size:14px; }
+.thu_luoi { display:grid; gap:16px; }
+.thu { border:1px solid var(--vien); border-left:5px solid #c2203b; border-radius:12px; padding:16px 18px; }
+.thu_dau { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; align-items:center; }
+.thu small { display:block; color:var(--phu); font-size:12px; }
+.thu_td { margin:12px 0 8px; }
+.thu_nd { white-space:pre-wrap; font-family:inherit; font-size:14px; line-height:1.6; background:#fbf7f8;
+          border-radius:10px; padding:14px; margin:0; max-height:380px; overflow:auto; }
+.thu_nut { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+.thu_nut button,.thu_nut a { border:1px solid #c2203b; color:#c2203b; background:#fff; border-radius:999px;
+                             padding:7px 16px; font-size:14px; cursor:pointer; text-decoration:none; }
+.thu_nut button.da_chep { background:#0e9f6e; border-color:#0e9f6e; color:#fff; }
 footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
 </style></head>
 <body>
 <header>
   <h1>Đánh giá tín dụng khách hàng</h1>
-  <p>Schema <b>fintech_sample</b> · Ngưỡng: CREDIT_SCORE &gt; 5 · Cập nhật 21/12/2026</p>
+  <p>Schema <b>fintech_sample</b> · Ngưỡng: CREDIT_SCORE &gt; 5 · Cập nhật 21/12/2026 · <a class="link_noel" href="#chien_dich">🎄 Xem chiến dịch email Noel</a></p>
 </header>
 <main>
   <section class="kpi">
@@ -70,7 +93,7 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
     <div class="xanh"><small>Khách có điểm &gt; 5</small><b>3</b></div>
     <div><small>Tỷ lệ đạt</small><b>50%</b></div>
     <div><small>Điểm trung bình</small><b>6.2</b></div>
-    <div><small>Tổng số dư khách đạt</small><b style="font-size:22px">928,137 đ</b></div>
+    <div><small>Tổng số dư khách đạt</small><b style="font-size:22px">928.137 đ</b></div>
   </section>
 
   <section class="khung">
@@ -104,10 +127,10 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>Nữ</dd>
             <dt>Ngày sinh</dt><dd>10/02/2001</dd>
-            <dt>Thu nhập</dt><dd>12,000,000 đ</dd>
+            <dt>Thu nhập</dt><dd>12.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Hải Châu, Đà Nẵng</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 12,000,000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 124,234 đ, trạng thái: pending.</li><li>Có tài khoản đang chờ duyệt.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 12.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 124.234 đ, trạng thái: pending.</li><li>Có tài khoản đang chờ duyệt.</li></ul></div>
           
         </article>
         <article class="the dat" data-dat="1">
@@ -127,10 +150,10 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>Nữ</dd>
             <dt>Ngày sinh</dt><dd>20/05/2004</dd>
-            <dt>Thu nhập</dt><dd>15,000,000 đ</dd>
+            <dt>Thu nhập</dt><dd>15.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Quận 1, TP.HCM</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 15,000,000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 678,903 đ, trạng thái: active.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 15.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 678.903 đ, trạng thái: active.</li></ul></div>
           <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: ngày đăng ký tài khoản trước ngày sinh</div>
         </article>
         <article class="the dat" data-dat="1">
@@ -150,10 +173,10 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>Nam</dd>
             <dt>Ngày sinh</dt><dd>15/08/1999</dd>
-            <dt>Thu nhập</dt><dd>25,000,000 đ</dd>
+            <dt>Thu nhập</dt><dd>25.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Cầu Giấy, Hà Nội</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Tín dụng tốt, đủ điều kiện duyệt vay thông thường.</li><li>Thu nhập 25,000,000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 125,000 đ, trạng thái: active.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Tín dụng tốt, đủ điều kiện duyệt vay thông thường.</li><li>Thu nhập 25.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 125.000 đ, trạng thái: active.</li></ul></div>
           
         </article>
         <article class="the khong_dat" data-dat="0">
@@ -173,10 +196,10 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>Nam</dd>
             <dt>Ngày sinh</dt><dd>30/11/1995</dd>
-            <dt>Thu nhập</dt><dd>40,000,000 đ</dd>
+            <dt>Thu nhập</dt><dd>40.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Ninh Kiều, Cần Thơ</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Đúng ngưỡng 5 điểm, chưa đạt yêu cầu &gt; 5; cần thêm hồ sơ chứng minh khả năng trả nợ.</li><li>Thu nhập 40,000,000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 1,234,556 đ, trạng thái: close.</li><li>Có tài khoản đã đóng – nên kiểm tra lý do.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Đúng ngưỡng 5 điểm, chưa đạt yêu cầu &gt; 5; cần thêm hồ sơ chứng minh khả năng trả nợ.</li><li>Thu nhập 40.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 1.234.556 đ, trạng thái: close.</li><li>Có tài khoản đã đóng – nên kiểm tra lý do.</li></ul></div>
           
         </article>
         <article class="the khong_dat" data-dat="0">
@@ -196,10 +219,10 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>Nữ</dd>
             <dt>Ngày sinh</dt><dd>07/07/2003</dd>
-            <dt>Thu nhập</dt><dd>9,000,000 đ</dd>
+            <dt>Thu nhập</dt><dd>9.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Thủ Đức, TP.HCM</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập 9,000,000 đ/tháng, khá thấp so với nghĩa vụ trả nợ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập 9.000.000 đ/tháng, khá thấp so với nghĩa vụ trả nợ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
           
         </article>
         <article class="the khong_dat" data-dat="0">
@@ -219,12 +242,167 @@ footer { text-align:center; color:var(--phu); font-size:13px; margin:30px 0; }
           <dl>
             <dt>Giới tính</dt><dd>NỮ</dd>
             <dt>Ngày sinh</dt><dd>09/09/9882</dd>
-            <dt>Thu nhập</dt><dd>2,235,533,443 đ</dd>
+            <dt>Thu nhập</dt><dd>2.235.533.443 đ</dd>
             <dt>Địa chỉ</dt><dd>phường an khánh</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập khai báo 2,235,533,443 đ/tháng, cao bất thường – cần xác minh chứng từ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập khai báo 2.235.533.443 đ/tháng, cao bất thường – cần xác minh chứng từ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
           <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</div>
         </article></section>
+  
+  <section id="chien_dich" class="noel">
+    <div class="noel_dau">
+      <span class="tuyet">❄ ❅ ❆</span>
+      <h2>Chiến dịch Noel · Gói Rạng Rỡ Noel</h2>
+      <p>Mùa lễ này, dành riêng cho phái đẹp · Sản phẩm minh họa của FinSample Bank · Ưu đãi đến 31/12/2026</p>
+    </div>
+    <div class="ql_luoi"><div class='ql'><b>Thẻ tín dụng Rose</b><p>Hoàn tiền 15% khi mua sắm mỹ phẩm, thời trang, spa và nhà sách (tối đa 1.500.000 đ/tháng). Miễn phí thường niên năm đầu. Mở thẻ online trong 5 phút.</p></div><div class='ql'><b>Tiết kiệm Quỹ Hồng</b><p>Cộng thêm 0,5%/năm so với lãi suất niêm yết, kỳ hạn 6 hoặc 12 tháng, gửi từ 1.000.000 đ. Rút trước hạn vẫn được giữ lãi không kỳ hạn.</p></div><div class='ql'><b>Bảo hiểm An Tâm Hồng</b><p>Miễn phí 3 tháng đầu, gồm khám tầm soát ung thư vú và cổ tử cung, tư vấn sức khỏe 24/7 với bác sĩ nữ.</p></div></div>
+    <p class="qua">🎁 Đăng ký trước 31/12/2026 nhận ngay voucher 500.000 đ tại các thương hiệu làm đẹp liên kết.</p>
+  </section>
+  <section class="khung">
+    <h2>Email gửi khách hàng nữ (4 email · 2 mời đủ gói)</h2>
+    <p class="phu">Điền [Hotline chi nhánh], [Tên nhân viên], [Chi nhánh] trước khi gửi. Danh sách đầy đủ lưu trong file email_noel_khach_nu.csv.</p>
+    <div class="thu_luoi">
+        <article class="thu">
+          <div class="thu_dau">
+            <div><small>Gửi đến</small><b>chi.le@gmail.com</b> · Khách #3 · 10 điểm</div>
+            <span class="hang xs">Mời đủ gói · có thẻ Rose</span>
+          </div>
+          
+          <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel dành riêng cho chị: hoàn tiền 15% khi mua sắm và lãi suất tiết kiệm cộng thêm</b></div>
+          <pre class="thu_nd">Kính gửi chị,
+
+Giáng sinh là mùa của những món quà – và chị xứng đáng được chiều chuộng. FinSample Bank xin gửi đến chị Gói Rạng Rỡ Noel, gói sản phẩm chỉ dành cho khách hàng nữ, với 3 quyền lợi trong một:
+
+1. Thẻ tín dụng Rose: Hoàn tiền 15% khi mua sắm mỹ phẩm, thời trang, spa và nhà sách (tối đa 1.500.000 đ/tháng). Miễn phí thường niên năm đầu. Mở thẻ online trong 5 phút.
+2. Tiết kiệm Quỹ Hồng: Cộng thêm 0,5%/năm so với lãi suất niêm yết, kỳ hạn 6 hoặc 12 tháng, gửi từ 1.000.000 đ. Rút trước hạn vẫn được giữ lãi không kỳ hạn.
+3. Bảo hiểm An Tâm Hồng: Miễn phí 3 tháng đầu, gồm khám tầm soát ung thư vú và cổ tử cung, tư vấn sức khỏe 24/7 với bác sĩ nữ.
+
+Dành riêng cho chị:
+• Nhờ lịch sử tín dụng tốt, chị được duyệt trước hạn mức thẻ Rose dự kiến 36.000.000 đ.
+• Ví dụ: chị chi 4.000.000 đ sắm quà Noel bằng thẻ Rose, chị nhận lại 600.000 đ tiền hoàn.
+• Gửi 50.000.000 đ vào Quỹ Hồng kỳ hạn 12 tháng, chị nhận thêm khoảng 250.000 đ tiền lãi so với gửi thông thường.
+
+🎁 Quà Noel: Đăng ký trước 31/12/2026 nhận ngay voucher 500.000 đ tại các thương hiệu làm đẹp liên kết.
+
+Cách đăng ký (chỉ 1 bước): trả lời email này với nội dung &quot;ĐĂNG KÝ&quot;, hoặc gọi [Hotline chi nhánh]. Chuyên viên sẽ liên hệ trong 24 giờ để hoàn tất hồ sơ online.
+
+Chúc chị và gia đình một mùa Giáng sinh ấm áp, an lành!
+
+Trân trọng,
+[Tên nhân viên] – Chuyên viên khách hàng cá nhân
+FinSample Bank – [Chi nhánh]
+
+Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi suất cuối cùng phụ thuộc kết quả thẩm định hồ sơ. FinSample Bank không bao giờ yêu cầu chị cung cấp mật khẩu hay mã OTP qua email.</pre>
+          <div class="thu_nut">
+            <button class="nut_chep">Sao chép nội dung</button>
+            <a class="nut_mail" href="mailto:chi.le%40gmail.com?subject=%F0%9F%8E%84%20Qu%C3%A0%20Noel%20d%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%20ho%C3%A0n%20ti%E1%BB%81n%2015%25%20khi%20mua%20s%E1%BA%AFm%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20ti%E1%BA%BFt%20ki%E1%BB%87m%20c%E1%BB%99ng%20th%C3%AAm&amp;body=K%C3%ADnh%20g%E1%BB%ADi%20ch%E1%BB%8B%2C%0A%0AGi%C3%A1ng%20sinh%20l%C3%A0%20m%C3%B9a%20c%E1%BB%A7a%20nh%E1%BB%AFng%20m%C3%B3n%20qu%C3%A0%20%E2%80%93%20v%C3%A0%20ch%E1%BB%8B%20x%E1%BB%A9ng%20%C4%91%C3%A1ng%20%C4%91%C6%B0%E1%BB%A3c%20chi%E1%BB%81u%20chu%E1%BB%99ng.%20FinSample%20Bank%20xin%20g%E1%BB%ADi%20%C4%91%E1%BA%BFn%20ch%E1%BB%8B%20G%C3%B3i%20R%E1%BA%A1ng%20R%E1%BB%A1%20Noel%2C%20g%C3%B3i%20s%E1%BA%A3n%20ph%E1%BA%A9m%20ch%E1%BB%89%20d%C3%A0nh%20cho%20kh%C3%A1ch%20h%C3%A0ng%20n%E1%BB%AF%2C%20v%E1%BB%9Bi%203%20quy%E1%BB%81n%20l%E1%BB%A3i%20trong%20m%E1%BB%99t%3A%0A%0A1.%20Th%E1%BA%BB%20t%C3%ADn%20d%E1%BB%A5ng%20Rose%3A%20Ho%C3%A0n%20ti%E1%BB%81n%2015%25%20khi%20mua%20s%E1%BA%AFm%20m%E1%BB%B9%20ph%E1%BA%A9m%2C%20th%E1%BB%9Di%20trang%2C%20spa%20v%C3%A0%20nh%C3%A0%20s%C3%A1ch%20%28t%E1%BB%91i%20%C4%91a%201.500.000%20%C4%91/th%C3%A1ng%29.%20Mi%E1%BB%85n%20ph%C3%AD%20th%C6%B0%E1%BB%9Dng%20ni%C3%AAn%20n%C4%83m%20%C4%91%E1%BA%A7u.%20M%E1%BB%9F%20th%E1%BA%BB%20online%20trong%205%20ph%C3%BAt.%0A2.%20Ti%E1%BA%BFt%20ki%E1%BB%87m%20Qu%E1%BB%B9%20H%E1%BB%93ng%3A%20C%E1%BB%99ng%20th%C3%AAm%200%2C5%25/n%C4%83m%20so%20v%E1%BB%9Bi%20l%C3%A3i%20su%E1%BA%A5t%20ni%C3%AAm%20y%E1%BA%BFt%2C%20k%E1%BB%B3%20h%E1%BA%A1n%206%20ho%E1%BA%B7c%2012%20th%C3%A1ng%2C%20g%E1%BB%ADi%20t%E1%BB%AB%201.000.000%20%C4%91.%20R%C3%BAt%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20v%E1%BA%ABn%20%C4%91%C6%B0%E1%BB%A3c%20gi%E1%BB%AF%20l%C3%A3i%20kh%C3%B4ng%20k%E1%BB%B3%20h%E1%BA%A1n.%0A3.%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%3A%20Mi%E1%BB%85n%20ph%C3%AD%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u%2C%20g%E1%BB%93m%20kh%C3%A1m%20t%E1%BA%A7m%20so%C3%A1t%20ung%20th%C6%B0%20v%C3%BA%20v%C3%A0%20c%E1%BB%95%20t%E1%BB%AD%20cung%2C%20t%C6%B0%20v%E1%BA%A5n%20s%E1%BB%A9c%20kh%E1%BB%8Fe%2024/7%20v%E1%BB%9Bi%20b%C3%A1c%20s%C4%A9%20n%E1%BB%AF.%0A%0AD%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%0A%E2%80%A2%20Nh%E1%BB%9D%20l%E1%BB%8Bch%20s%E1%BB%AD%20t%C3%ADn%20d%E1%BB%A5ng%20t%E1%BB%91t%2C%20ch%E1%BB%8B%20%C4%91%C6%B0%E1%BB%A3c%20duy%E1%BB%87t%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20Rose%20d%E1%BB%B1%20ki%E1%BA%BFn%2036.000.000%20%C4%91.%0A%E2%80%A2%20V%C3%AD%20d%E1%BB%A5%3A%20ch%E1%BB%8B%20chi%204.000.000%20%C4%91%20s%E1%BA%AFm%20qu%C3%A0%20Noel%20b%E1%BA%B1ng%20th%E1%BA%BB%20Rose%2C%20ch%E1%BB%8B%20nh%E1%BA%ADn%20l%E1%BA%A1i%20600.000%20%C4%91%20ti%E1%BB%81n%20ho%C3%A0n.%0A%E2%80%A2%20G%E1%BB%ADi%2050.000.000%20%C4%91%20v%C3%A0o%20Qu%E1%BB%B9%20H%E1%BB%93ng%20k%E1%BB%B3%20h%E1%BA%A1n%2012%20th%C3%A1ng%2C%20ch%E1%BB%8B%20nh%E1%BA%ADn%20th%C3%AAm%20kho%E1%BA%A3ng%20250.000%20%C4%91%20ti%E1%BB%81n%20l%C3%A3i%20so%20v%E1%BB%9Bi%20g%E1%BB%ADi%20th%C3%B4ng%20th%C6%B0%E1%BB%9Dng.%0A%0A%F0%9F%8E%81%20Qu%C3%A0%20Noel%3A%20%C4%90%C4%83ng%20k%C3%BD%20tr%C6%B0%E1%BB%9Bc%2031/12/2026%20nh%E1%BA%ADn%20ngay%20voucher%20500.000%20%C4%91%20t%E1%BA%A1i%20c%C3%A1c%20th%C6%B0%C6%A1ng%20hi%E1%BB%87u%20l%C3%A0m%20%C4%91%E1%BA%B9p%20li%C3%AAn%20k%E1%BA%BFt.%0A%0AC%C3%A1ch%20%C4%91%C4%83ng%20k%C3%BD%20%28ch%E1%BB%89%201%20b%C6%B0%E1%BB%9Bc%29%3A%20tr%E1%BA%A3%20l%E1%BB%9Di%20email%20n%C3%A0y%20v%E1%BB%9Bi%20n%E1%BB%99i%20dung%20%22%C4%90%C4%82NG%20K%C3%9D%22%2C%20ho%E1%BA%B7c%20g%E1%BB%8Di%20%5BHotline%20chi%20nh%C3%A1nh%5D.%20Chuy%C3%AAn%20vi%C3%AAn%20s%E1%BA%BD%20li%C3%AAn%20h%E1%BB%87%20trong%2024%20gi%E1%BB%9D%20%C4%91%E1%BB%83%20ho%C3%A0n%20t%E1%BA%A5t%20h%E1%BB%93%20s%C6%A1%20online.%0A%0ACh%C3%BAc%20ch%E1%BB%8B%20v%C3%A0%20gia%20%C4%91%C3%ACnh%20m%E1%BB%99t%20m%C3%B9a%20Gi%C3%A1ng%20sinh%20%E1%BA%A5m%20%C3%A1p%2C%20an%20l%C3%A0nh%21%0A%0ATr%C3%A2n%20tr%E1%BB%8Dng%2C%0A%5BT%C3%AAn%20nh%C3%A2n%20vi%C3%AAn%5D%20%E2%80%93%20Chuy%C3%AAn%20vi%C3%AAn%20kh%C3%A1ch%20h%C3%A0ng%20c%C3%A1%20nh%C3%A2n%0AFinSample%20Bank%20%E2%80%93%20%5BChi%20nh%C3%A1nh%5D%0A%0AL%C6%B0u%20%C3%BD%3A%20%C6%AFu%20%C4%91%C3%A3i%20%C3%A1p%20d%E1%BB%A5ng%20%C4%91%E1%BA%BFn%2031/12/2026.%20H%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20cu%E1%BB%91i%20c%C3%B9ng%20ph%E1%BB%A5%20thu%E1%BB%99c%20k%E1%BA%BFt%20qu%E1%BA%A3%20th%E1%BA%A9m%20%C4%91%E1%BB%8Bnh%20h%E1%BB%93%20s%C6%A1.%20FinSample%20Bank%20kh%C3%B4ng%20bao%20gi%E1%BB%9D%20y%C3%AAu%20c%E1%BA%A7u%20ch%E1%BB%8B%20cung%20c%E1%BA%A5p%20m%E1%BA%ADt%20kh%E1%BA%A9u%20hay%20m%C3%A3%20OTP%20qua%20email.">Mở bằng ứng dụng email</a>
+          </div>
+        </article>
+        <article class="thu">
+          <div class="thu_dau">
+            <div><small>Gửi đến</small><b>an.nguyen@gmail.com</b> · Khách #1 · 9 điểm</div>
+            <span class="hang xs">Mời đủ gói · có thẻ Rose</span>
+          </div>
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: ngày đăng ký tài khoản trước ngày sinh</div>
+          <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel dành riêng cho chị: hoàn tiền 15% khi mua sắm và lãi suất tiết kiệm cộng thêm</b></div>
+          <pre class="thu_nd">Kính gửi chị,
+
+Giáng sinh là mùa của những món quà – và chị xứng đáng được chiều chuộng. FinSample Bank xin gửi đến chị Gói Rạng Rỡ Noel, gói sản phẩm chỉ dành cho khách hàng nữ, với 3 quyền lợi trong một:
+
+1. Thẻ tín dụng Rose: Hoàn tiền 15% khi mua sắm mỹ phẩm, thời trang, spa và nhà sách (tối đa 1.500.000 đ/tháng). Miễn phí thường niên năm đầu. Mở thẻ online trong 5 phút.
+2. Tiết kiệm Quỹ Hồng: Cộng thêm 0,5%/năm so với lãi suất niêm yết, kỳ hạn 6 hoặc 12 tháng, gửi từ 1.000.000 đ. Rút trước hạn vẫn được giữ lãi không kỳ hạn.
+3. Bảo hiểm An Tâm Hồng: Miễn phí 3 tháng đầu, gồm khám tầm soát ung thư vú và cổ tử cung, tư vấn sức khỏe 24/7 với bác sĩ nữ.
+
+Dành riêng cho chị:
+• Nhờ lịch sử tín dụng tốt, chị được duyệt trước hạn mức thẻ Rose dự kiến 45.000.000 đ.
+• Ví dụ: chị chi 4.000.000 đ sắm quà Noel bằng thẻ Rose, chị nhận lại 600.000 đ tiền hoàn.
+• Gửi 50.000.000 đ vào Quỹ Hồng kỳ hạn 12 tháng, chị nhận thêm khoảng 250.000 đ tiền lãi so với gửi thông thường.
+
+🎁 Quà Noel: Đăng ký trước 31/12/2026 nhận ngay voucher 500.000 đ tại các thương hiệu làm đẹp liên kết.
+
+Cách đăng ký (chỉ 1 bước): trả lời email này với nội dung &quot;ĐĂNG KÝ&quot;, hoặc gọi [Hotline chi nhánh]. Chuyên viên sẽ liên hệ trong 24 giờ để hoàn tất hồ sơ online.
+
+Chúc chị và gia đình một mùa Giáng sinh ấm áp, an lành!
+
+Trân trọng,
+[Tên nhân viên] – Chuyên viên khách hàng cá nhân
+FinSample Bank – [Chi nhánh]
+
+Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi suất cuối cùng phụ thuộc kết quả thẩm định hồ sơ. FinSample Bank không bao giờ yêu cầu chị cung cấp mật khẩu hay mã OTP qua email.</pre>
+          <div class="thu_nut">
+            <button class="nut_chep">Sao chép nội dung</button>
+            <a class="nut_mail" href="mailto:an.nguyen%40gmail.com?subject=%F0%9F%8E%84%20Qu%C3%A0%20Noel%20d%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%20ho%C3%A0n%20ti%E1%BB%81n%2015%25%20khi%20mua%20s%E1%BA%AFm%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20ti%E1%BA%BFt%20ki%E1%BB%87m%20c%E1%BB%99ng%20th%C3%AAm&amp;body=K%C3%ADnh%20g%E1%BB%ADi%20ch%E1%BB%8B%2C%0A%0AGi%C3%A1ng%20sinh%20l%C3%A0%20m%C3%B9a%20c%E1%BB%A7a%20nh%E1%BB%AFng%20m%C3%B3n%20qu%C3%A0%20%E2%80%93%20v%C3%A0%20ch%E1%BB%8B%20x%E1%BB%A9ng%20%C4%91%C3%A1ng%20%C4%91%C6%B0%E1%BB%A3c%20chi%E1%BB%81u%20chu%E1%BB%99ng.%20FinSample%20Bank%20xin%20g%E1%BB%ADi%20%C4%91%E1%BA%BFn%20ch%E1%BB%8B%20G%C3%B3i%20R%E1%BA%A1ng%20R%E1%BB%A1%20Noel%2C%20g%C3%B3i%20s%E1%BA%A3n%20ph%E1%BA%A9m%20ch%E1%BB%89%20d%C3%A0nh%20cho%20kh%C3%A1ch%20h%C3%A0ng%20n%E1%BB%AF%2C%20v%E1%BB%9Bi%203%20quy%E1%BB%81n%20l%E1%BB%A3i%20trong%20m%E1%BB%99t%3A%0A%0A1.%20Th%E1%BA%BB%20t%C3%ADn%20d%E1%BB%A5ng%20Rose%3A%20Ho%C3%A0n%20ti%E1%BB%81n%2015%25%20khi%20mua%20s%E1%BA%AFm%20m%E1%BB%B9%20ph%E1%BA%A9m%2C%20th%E1%BB%9Di%20trang%2C%20spa%20v%C3%A0%20nh%C3%A0%20s%C3%A1ch%20%28t%E1%BB%91i%20%C4%91a%201.500.000%20%C4%91/th%C3%A1ng%29.%20Mi%E1%BB%85n%20ph%C3%AD%20th%C6%B0%E1%BB%9Dng%20ni%C3%AAn%20n%C4%83m%20%C4%91%E1%BA%A7u.%20M%E1%BB%9F%20th%E1%BA%BB%20online%20trong%205%20ph%C3%BAt.%0A2.%20Ti%E1%BA%BFt%20ki%E1%BB%87m%20Qu%E1%BB%B9%20H%E1%BB%93ng%3A%20C%E1%BB%99ng%20th%C3%AAm%200%2C5%25/n%C4%83m%20so%20v%E1%BB%9Bi%20l%C3%A3i%20su%E1%BA%A5t%20ni%C3%AAm%20y%E1%BA%BFt%2C%20k%E1%BB%B3%20h%E1%BA%A1n%206%20ho%E1%BA%B7c%2012%20th%C3%A1ng%2C%20g%E1%BB%ADi%20t%E1%BB%AB%201.000.000%20%C4%91.%20R%C3%BAt%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20v%E1%BA%ABn%20%C4%91%C6%B0%E1%BB%A3c%20gi%E1%BB%AF%20l%C3%A3i%20kh%C3%B4ng%20k%E1%BB%B3%20h%E1%BA%A1n.%0A3.%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%3A%20Mi%E1%BB%85n%20ph%C3%AD%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u%2C%20g%E1%BB%93m%20kh%C3%A1m%20t%E1%BA%A7m%20so%C3%A1t%20ung%20th%C6%B0%20v%C3%BA%20v%C3%A0%20c%E1%BB%95%20t%E1%BB%AD%20cung%2C%20t%C6%B0%20v%E1%BA%A5n%20s%E1%BB%A9c%20kh%E1%BB%8Fe%2024/7%20v%E1%BB%9Bi%20b%C3%A1c%20s%C4%A9%20n%E1%BB%AF.%0A%0AD%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%0A%E2%80%A2%20Nh%E1%BB%9D%20l%E1%BB%8Bch%20s%E1%BB%AD%20t%C3%ADn%20d%E1%BB%A5ng%20t%E1%BB%91t%2C%20ch%E1%BB%8B%20%C4%91%C6%B0%E1%BB%A3c%20duy%E1%BB%87t%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20Rose%20d%E1%BB%B1%20ki%E1%BA%BFn%2045.000.000%20%C4%91.%0A%E2%80%A2%20V%C3%AD%20d%E1%BB%A5%3A%20ch%E1%BB%8B%20chi%204.000.000%20%C4%91%20s%E1%BA%AFm%20qu%C3%A0%20Noel%20b%E1%BA%B1ng%20th%E1%BA%BB%20Rose%2C%20ch%E1%BB%8B%20nh%E1%BA%ADn%20l%E1%BA%A1i%20600.000%20%C4%91%20ti%E1%BB%81n%20ho%C3%A0n.%0A%E2%80%A2%20G%E1%BB%ADi%2050.000.000%20%C4%91%20v%C3%A0o%20Qu%E1%BB%B9%20H%E1%BB%93ng%20k%E1%BB%B3%20h%E1%BA%A1n%2012%20th%C3%A1ng%2C%20ch%E1%BB%8B%20nh%E1%BA%ADn%20th%C3%AAm%20kho%E1%BA%A3ng%20250.000%20%C4%91%20ti%E1%BB%81n%20l%C3%A3i%20so%20v%E1%BB%9Bi%20g%E1%BB%ADi%20th%C3%B4ng%20th%C6%B0%E1%BB%9Dng.%0A%0A%F0%9F%8E%81%20Qu%C3%A0%20Noel%3A%20%C4%90%C4%83ng%20k%C3%BD%20tr%C6%B0%E1%BB%9Bc%2031/12/2026%20nh%E1%BA%ADn%20ngay%20voucher%20500.000%20%C4%91%20t%E1%BA%A1i%20c%C3%A1c%20th%C6%B0%C6%A1ng%20hi%E1%BB%87u%20l%C3%A0m%20%C4%91%E1%BA%B9p%20li%C3%AAn%20k%E1%BA%BFt.%0A%0AC%C3%A1ch%20%C4%91%C4%83ng%20k%C3%BD%20%28ch%E1%BB%89%201%20b%C6%B0%E1%BB%9Bc%29%3A%20tr%E1%BA%A3%20l%E1%BB%9Di%20email%20n%C3%A0y%20v%E1%BB%9Bi%20n%E1%BB%99i%20dung%20%22%C4%90%C4%82NG%20K%C3%9D%22%2C%20ho%E1%BA%B7c%20g%E1%BB%8Di%20%5BHotline%20chi%20nh%C3%A1nh%5D.%20Chuy%C3%AAn%20vi%C3%AAn%20s%E1%BA%BD%20li%C3%AAn%20h%E1%BB%87%20trong%2024%20gi%E1%BB%9D%20%C4%91%E1%BB%83%20ho%C3%A0n%20t%E1%BA%A5t%20h%E1%BB%93%20s%C6%A1%20online.%0A%0ACh%C3%BAc%20ch%E1%BB%8B%20v%C3%A0%20gia%20%C4%91%C3%ACnh%20m%E1%BB%99t%20m%C3%B9a%20Gi%C3%A1ng%20sinh%20%E1%BA%A5m%20%C3%A1p%2C%20an%20l%C3%A0nh%21%0A%0ATr%C3%A2n%20tr%E1%BB%8Dng%2C%0A%5BT%C3%AAn%20nh%C3%A2n%20vi%C3%AAn%5D%20%E2%80%93%20Chuy%C3%AAn%20vi%C3%AAn%20kh%C3%A1ch%20h%C3%A0ng%20c%C3%A1%20nh%C3%A2n%0AFinSample%20Bank%20%E2%80%93%20%5BChi%20nh%C3%A1nh%5D%0A%0AL%C6%B0u%20%C3%BD%3A%20%C6%AFu%20%C4%91%C3%A3i%20%C3%A1p%20d%E1%BB%A5ng%20%C4%91%E1%BA%BFn%2031/12/2026.%20H%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20cu%E1%BB%91i%20c%C3%B9ng%20ph%E1%BB%A5%20thu%E1%BB%99c%20k%E1%BA%BFt%20qu%E1%BA%A3%20th%E1%BA%A9m%20%C4%91%E1%BB%8Bnh%20h%E1%BB%93%20s%C6%A1.%20FinSample%20Bank%20kh%C3%B4ng%20bao%20gi%E1%BB%9D%20y%C3%AAu%20c%E1%BA%A7u%20ch%E1%BB%8B%20cung%20c%E1%BA%A5p%20m%E1%BA%ADt%20kh%E1%BA%A9u%20hay%20m%C3%A3%20OTP%20qua%20email.">Mở bằng ứng dụng email</a>
+          </div>
+        </article>
+        <article class="thu">
+          <div class="thu_dau">
+            <div><small>Gửi đến</small><b>em.vo@gmail.com</b> · Khách #5 · 3 điểm</div>
+            <span class="hang nguong">Không mời thẻ tín dụng (điểm ≤ 5)</span>
+          </div>
+          
+          <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel cho chị: tiết kiệm lãi suất cộng thêm 0,5% và bảo hiểm sức khỏe miễn phí</b></div>
+          <pre class="thu_nd">Kính gửi chị,
+
+Mùa Giáng sinh là dịp để chăm sóc bản thân và chuẩn bị cho năm mới vững vàng hơn. FinSample Bank xin gửi đến chị Gói Rạng Rỡ Noel – gói sản phẩm chỉ dành cho khách hàng nữ:
+
+1. Tiết kiệm Quỹ Hồng: Cộng thêm 0,5%/năm so với lãi suất niêm yết, kỳ hạn 6 hoặc 12 tháng, gửi từ 1.000.000 đ. Rút trước hạn vẫn được giữ lãi không kỳ hạn.
+2. Bảo hiểm An Tâm Hồng: Miễn phí 3 tháng đầu, gồm khám tầm soát ung thư vú và cổ tử cung, tư vấn sức khỏe 24/7 với bác sĩ nữ.
+
+Dành riêng cho chị:
+• Gửi chỉ từ 1.000.000 đ/tháng vào Quỹ Hồng, sau 12 tháng chị có một khoản dự phòng cho Tết và những dự định mới.
+• Bảo hiểm An Tâm Hồng giúp chị an tâm về sức khỏe mà không tốn phí trong 3 tháng đầu.
+
+🎁 Quà Noel: Đăng ký trước 31/12/2026 nhận ngay voucher 500.000 đ tại các thương hiệu làm đẹp liên kết.
+
+Cách đăng ký: trả lời email này với nội dung &quot;ĐĂNG KÝ&quot;, hoặc gọi [Hotline chi nhánh].
+
+Chúc chị và gia đình một mùa Giáng sinh ấm áp, an lành!
+
+Trân trọng,
+[Tên nhân viên] – Chuyên viên khách hàng cá nhân
+FinSample Bank – [Chi nhánh]
+
+Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi suất cuối cùng phụ thuộc kết quả thẩm định hồ sơ. FinSample Bank không bao giờ yêu cầu chị cung cấp mật khẩu hay mã OTP qua email.</pre>
+          <div class="thu_nut">
+            <button class="nut_chep">Sao chép nội dung</button>
+            <a class="nut_mail" href="mailto:em.vo%40gmail.com?subject=%F0%9F%8E%84%20Qu%C3%A0%20Noel%20cho%20ch%E1%BB%8B%3A%20ti%E1%BA%BFt%20ki%E1%BB%87m%20l%C3%A3i%20su%E1%BA%A5t%20c%E1%BB%99ng%20th%C3%AAm%200%2C5%25%20v%C3%A0%20b%E1%BA%A3o%20hi%E1%BB%83m%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20mi%E1%BB%85n%20ph%C3%AD&amp;body=K%C3%ADnh%20g%E1%BB%ADi%20ch%E1%BB%8B%2C%0A%0AM%C3%B9a%20Gi%C3%A1ng%20sinh%20l%C3%A0%20d%E1%BB%8Bp%20%C4%91%E1%BB%83%20ch%C4%83m%20s%C3%B3c%20b%E1%BA%A3n%20th%C3%A2n%20v%C3%A0%20chu%E1%BA%A9n%20b%E1%BB%8B%20cho%20n%C4%83m%20m%E1%BB%9Bi%20v%E1%BB%AFng%20v%C3%A0ng%20h%C6%A1n.%20FinSample%20Bank%20xin%20g%E1%BB%ADi%20%C4%91%E1%BA%BFn%20ch%E1%BB%8B%20G%C3%B3i%20R%E1%BA%A1ng%20R%E1%BB%A1%20Noel%20%E2%80%93%20g%C3%B3i%20s%E1%BA%A3n%20ph%E1%BA%A9m%20ch%E1%BB%89%20d%C3%A0nh%20cho%20kh%C3%A1ch%20h%C3%A0ng%20n%E1%BB%AF%3A%0A%0A1.%20Ti%E1%BA%BFt%20ki%E1%BB%87m%20Qu%E1%BB%B9%20H%E1%BB%93ng%3A%20C%E1%BB%99ng%20th%C3%AAm%200%2C5%25/n%C4%83m%20so%20v%E1%BB%9Bi%20l%C3%A3i%20su%E1%BA%A5t%20ni%C3%AAm%20y%E1%BA%BFt%2C%20k%E1%BB%B3%20h%E1%BA%A1n%206%20ho%E1%BA%B7c%2012%20th%C3%A1ng%2C%20g%E1%BB%ADi%20t%E1%BB%AB%201.000.000%20%C4%91.%20R%C3%BAt%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20v%E1%BA%ABn%20%C4%91%C6%B0%E1%BB%A3c%20gi%E1%BB%AF%20l%C3%A3i%20kh%C3%B4ng%20k%E1%BB%B3%20h%E1%BA%A1n.%0A2.%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%3A%20Mi%E1%BB%85n%20ph%C3%AD%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u%2C%20g%E1%BB%93m%20kh%C3%A1m%20t%E1%BA%A7m%20so%C3%A1t%20ung%20th%C6%B0%20v%C3%BA%20v%C3%A0%20c%E1%BB%95%20t%E1%BB%AD%20cung%2C%20t%C6%B0%20v%E1%BA%A5n%20s%E1%BB%A9c%20kh%E1%BB%8Fe%2024/7%20v%E1%BB%9Bi%20b%C3%A1c%20s%C4%A9%20n%E1%BB%AF.%0A%0AD%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%0A%E2%80%A2%20G%E1%BB%ADi%20ch%E1%BB%89%20t%E1%BB%AB%201.000.000%20%C4%91/th%C3%A1ng%20v%C3%A0o%20Qu%E1%BB%B9%20H%E1%BB%93ng%2C%20sau%2012%20th%C3%A1ng%20ch%E1%BB%8B%20c%C3%B3%20m%E1%BB%99t%20kho%E1%BA%A3n%20d%E1%BB%B1%20ph%C3%B2ng%20cho%20T%E1%BA%BFt%20v%C3%A0%20nh%E1%BB%AFng%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20m%E1%BB%9Bi.%0A%E2%80%A2%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%20gi%C3%BAp%20ch%E1%BB%8B%20an%20t%C3%A2m%20v%E1%BB%81%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20m%C3%A0%20kh%C3%B4ng%20t%E1%BB%91n%20ph%C3%AD%20trong%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u.%0A%0A%F0%9F%8E%81%20Qu%C3%A0%20Noel%3A%20%C4%90%C4%83ng%20k%C3%BD%20tr%C6%B0%E1%BB%9Bc%2031/12/2026%20nh%E1%BA%ADn%20ngay%20voucher%20500.000%20%C4%91%20t%E1%BA%A1i%20c%C3%A1c%20th%C6%B0%C6%A1ng%20hi%E1%BB%87u%20l%C3%A0m%20%C4%91%E1%BA%B9p%20li%C3%AAn%20k%E1%BA%BFt.%0A%0AC%C3%A1ch%20%C4%91%C4%83ng%20k%C3%BD%3A%20tr%E1%BA%A3%20l%E1%BB%9Di%20email%20n%C3%A0y%20v%E1%BB%9Bi%20n%E1%BB%99i%20dung%20%22%C4%90%C4%82NG%20K%C3%9D%22%2C%20ho%E1%BA%B7c%20g%E1%BB%8Di%20%5BHotline%20chi%20nh%C3%A1nh%5D.%0A%0ACh%C3%BAc%20ch%E1%BB%8B%20v%C3%A0%20gia%20%C4%91%C3%ACnh%20m%E1%BB%99t%20m%C3%B9a%20Gi%C3%A1ng%20sinh%20%E1%BA%A5m%20%C3%A1p%2C%20an%20l%C3%A0nh%21%0A%0ATr%C3%A2n%20tr%E1%BB%8Dng%2C%0A%5BT%C3%AAn%20nh%C3%A2n%20vi%C3%AAn%5D%20%E2%80%93%20Chuy%C3%AAn%20vi%C3%AAn%20kh%C3%A1ch%20h%C3%A0ng%20c%C3%A1%20nh%C3%A2n%0AFinSample%20Bank%20%E2%80%93%20%5BChi%20nh%C3%A1nh%5D%0A%0AL%C6%B0u%20%C3%BD%3A%20%C6%AFu%20%C4%91%C3%A3i%20%C3%A1p%20d%E1%BB%A5ng%20%C4%91%E1%BA%BFn%2031/12/2026.%20H%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20cu%E1%BB%91i%20c%C3%B9ng%20ph%E1%BB%A5%20thu%E1%BB%99c%20k%E1%BA%BFt%20qu%E1%BA%A3%20th%E1%BA%A9m%20%C4%91%E1%BB%8Bnh%20h%E1%BB%93%20s%C6%A1.%20FinSample%20Bank%20kh%C3%B4ng%20bao%20gi%E1%BB%9D%20y%C3%AAu%20c%E1%BA%A7u%20ch%E1%BB%8B%20cung%20c%E1%BA%A5p%20m%E1%BA%ADt%20kh%E1%BA%A9u%20hay%20m%C3%A3%20OTP%20qua%20email.">Mở bằng ứng dụng email</a>
+          </div>
+        </article>
+        <article class="thu">
+          <div class="thu_dau">
+            <div><small>Gửi đến</small><b>teo@gmail.com</b> · Khách #6 · 2 điểm</div>
+            <span class="hang nguong">Không mời thẻ tín dụng (điểm ≤ 5)</span>
+          </div>
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</div>
+          <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel cho chị: tiết kiệm lãi suất cộng thêm 0,5% và bảo hiểm sức khỏe miễn phí</b></div>
+          <pre class="thu_nd">Kính gửi chị,
+
+Mùa Giáng sinh là dịp để chăm sóc bản thân và chuẩn bị cho năm mới vững vàng hơn. FinSample Bank xin gửi đến chị Gói Rạng Rỡ Noel – gói sản phẩm chỉ dành cho khách hàng nữ:
+
+1. Tiết kiệm Quỹ Hồng: Cộng thêm 0,5%/năm so với lãi suất niêm yết, kỳ hạn 6 hoặc 12 tháng, gửi từ 1.000.000 đ. Rút trước hạn vẫn được giữ lãi không kỳ hạn.
+2. Bảo hiểm An Tâm Hồng: Miễn phí 3 tháng đầu, gồm khám tầm soát ung thư vú và cổ tử cung, tư vấn sức khỏe 24/7 với bác sĩ nữ.
+
+Dành riêng cho chị:
+• Gửi chỉ từ 1.000.000 đ/tháng vào Quỹ Hồng, sau 12 tháng chị có một khoản dự phòng cho Tết và những dự định mới.
+• Bảo hiểm An Tâm Hồng giúp chị an tâm về sức khỏe mà không tốn phí trong 3 tháng đầu.
+
+🎁 Quà Noel: Đăng ký trước 31/12/2026 nhận ngay voucher 500.000 đ tại các thương hiệu làm đẹp liên kết.
+
+Cách đăng ký: trả lời email này với nội dung &quot;ĐĂNG KÝ&quot;, hoặc gọi [Hotline chi nhánh].
+
+Chúc chị và gia đình một mùa Giáng sinh ấm áp, an lành!
+
+Trân trọng,
+[Tên nhân viên] – Chuyên viên khách hàng cá nhân
+FinSample Bank – [Chi nhánh]
+
+Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi suất cuối cùng phụ thuộc kết quả thẩm định hồ sơ. FinSample Bank không bao giờ yêu cầu chị cung cấp mật khẩu hay mã OTP qua email.</pre>
+          <div class="thu_nut">
+            <button class="nut_chep">Sao chép nội dung</button>
+            <a class="nut_mail" href="mailto:teo%40gmail.com?subject=%F0%9F%8E%84%20Qu%C3%A0%20Noel%20cho%20ch%E1%BB%8B%3A%20ti%E1%BA%BFt%20ki%E1%BB%87m%20l%C3%A3i%20su%E1%BA%A5t%20c%E1%BB%99ng%20th%C3%AAm%200%2C5%25%20v%C3%A0%20b%E1%BA%A3o%20hi%E1%BB%83m%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20mi%E1%BB%85n%20ph%C3%AD&amp;body=K%C3%ADnh%20g%E1%BB%ADi%20ch%E1%BB%8B%2C%0A%0AM%C3%B9a%20Gi%C3%A1ng%20sinh%20l%C3%A0%20d%E1%BB%8Bp%20%C4%91%E1%BB%83%20ch%C4%83m%20s%C3%B3c%20b%E1%BA%A3n%20th%C3%A2n%20v%C3%A0%20chu%E1%BA%A9n%20b%E1%BB%8B%20cho%20n%C4%83m%20m%E1%BB%9Bi%20v%E1%BB%AFng%20v%C3%A0ng%20h%C6%A1n.%20FinSample%20Bank%20xin%20g%E1%BB%ADi%20%C4%91%E1%BA%BFn%20ch%E1%BB%8B%20G%C3%B3i%20R%E1%BA%A1ng%20R%E1%BB%A1%20Noel%20%E2%80%93%20g%C3%B3i%20s%E1%BA%A3n%20ph%E1%BA%A9m%20ch%E1%BB%89%20d%C3%A0nh%20cho%20kh%C3%A1ch%20h%C3%A0ng%20n%E1%BB%AF%3A%0A%0A1.%20Ti%E1%BA%BFt%20ki%E1%BB%87m%20Qu%E1%BB%B9%20H%E1%BB%93ng%3A%20C%E1%BB%99ng%20th%C3%AAm%200%2C5%25/n%C4%83m%20so%20v%E1%BB%9Bi%20l%C3%A3i%20su%E1%BA%A5t%20ni%C3%AAm%20y%E1%BA%BFt%2C%20k%E1%BB%B3%20h%E1%BA%A1n%206%20ho%E1%BA%B7c%2012%20th%C3%A1ng%2C%20g%E1%BB%ADi%20t%E1%BB%AB%201.000.000%20%C4%91.%20R%C3%BAt%20tr%C6%B0%E1%BB%9Bc%20h%E1%BA%A1n%20v%E1%BA%ABn%20%C4%91%C6%B0%E1%BB%A3c%20gi%E1%BB%AF%20l%C3%A3i%20kh%C3%B4ng%20k%E1%BB%B3%20h%E1%BA%A1n.%0A2.%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%3A%20Mi%E1%BB%85n%20ph%C3%AD%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u%2C%20g%E1%BB%93m%20kh%C3%A1m%20t%E1%BA%A7m%20so%C3%A1t%20ung%20th%C6%B0%20v%C3%BA%20v%C3%A0%20c%E1%BB%95%20t%E1%BB%AD%20cung%2C%20t%C6%B0%20v%E1%BA%A5n%20s%E1%BB%A9c%20kh%E1%BB%8Fe%2024/7%20v%E1%BB%9Bi%20b%C3%A1c%20s%C4%A9%20n%E1%BB%AF.%0A%0AD%C3%A0nh%20ri%C3%AAng%20cho%20ch%E1%BB%8B%3A%0A%E2%80%A2%20G%E1%BB%ADi%20ch%E1%BB%89%20t%E1%BB%AB%201.000.000%20%C4%91/th%C3%A1ng%20v%C3%A0o%20Qu%E1%BB%B9%20H%E1%BB%93ng%2C%20sau%2012%20th%C3%A1ng%20ch%E1%BB%8B%20c%C3%B3%20m%E1%BB%99t%20kho%E1%BA%A3n%20d%E1%BB%B1%20ph%C3%B2ng%20cho%20T%E1%BA%BFt%20v%C3%A0%20nh%E1%BB%AFng%20d%E1%BB%B1%20%C4%91%E1%BB%8Bnh%20m%E1%BB%9Bi.%0A%E2%80%A2%20B%E1%BA%A3o%20hi%E1%BB%83m%20An%20T%C3%A2m%20H%E1%BB%93ng%20gi%C3%BAp%20ch%E1%BB%8B%20an%20t%C3%A2m%20v%E1%BB%81%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20m%C3%A0%20kh%C3%B4ng%20t%E1%BB%91n%20ph%C3%AD%20trong%203%20th%C3%A1ng%20%C4%91%E1%BA%A7u.%0A%0A%F0%9F%8E%81%20Qu%C3%A0%20Noel%3A%20%C4%90%C4%83ng%20k%C3%BD%20tr%C6%B0%E1%BB%9Bc%2031/12/2026%20nh%E1%BA%ADn%20ngay%20voucher%20500.000%20%C4%91%20t%E1%BA%A1i%20c%C3%A1c%20th%C6%B0%C6%A1ng%20hi%E1%BB%87u%20l%C3%A0m%20%C4%91%E1%BA%B9p%20li%C3%AAn%20k%E1%BA%BFt.%0A%0AC%C3%A1ch%20%C4%91%C4%83ng%20k%C3%BD%3A%20tr%E1%BA%A3%20l%E1%BB%9Di%20email%20n%C3%A0y%20v%E1%BB%9Bi%20n%E1%BB%99i%20dung%20%22%C4%90%C4%82NG%20K%C3%9D%22%2C%20ho%E1%BA%B7c%20g%E1%BB%8Di%20%5BHotline%20chi%20nh%C3%A1nh%5D.%0A%0ACh%C3%BAc%20ch%E1%BB%8B%20v%C3%A0%20gia%20%C4%91%C3%ACnh%20m%E1%BB%99t%20m%C3%B9a%20Gi%C3%A1ng%20sinh%20%E1%BA%A5m%20%C3%A1p%2C%20an%20l%C3%A0nh%21%0A%0ATr%C3%A2n%20tr%E1%BB%8Dng%2C%0A%5BT%C3%AAn%20nh%C3%A2n%20vi%C3%AAn%5D%20%E2%80%93%20Chuy%C3%AAn%20vi%C3%AAn%20kh%C3%A1ch%20h%C3%A0ng%20c%C3%A1%20nh%C3%A2n%0AFinSample%20Bank%20%E2%80%93%20%5BChi%20nh%C3%A1nh%5D%0A%0AL%C6%B0u%20%C3%BD%3A%20%C6%AFu%20%C4%91%C3%A3i%20%C3%A1p%20d%E1%BB%A5ng%20%C4%91%E1%BA%BFn%2031/12/2026.%20H%E1%BA%A1n%20m%E1%BB%A9c%20th%E1%BA%BB%20v%C3%A0%20l%C3%A3i%20su%E1%BA%A5t%20cu%E1%BB%91i%20c%C3%B9ng%20ph%E1%BB%A5%20thu%E1%BB%99c%20k%E1%BA%BFt%20qu%E1%BA%A3%20th%E1%BA%A9m%20%C4%91%E1%BB%8Bnh%20h%E1%BB%93%20s%C6%A1.%20FinSample%20Bank%20kh%C3%B4ng%20bao%20gi%E1%BB%9D%20y%C3%AAu%20c%E1%BA%A7u%20ch%E1%BB%8B%20cung%20c%E1%BA%A5p%20m%E1%BA%ADt%20kh%E1%BA%A9u%20hay%20m%C3%A3%20OTP%20qua%20email.">Mở bằng ứng dụng email</a>
+          </div>
+        </article></div>
+  </section>
   <footer>Nhận xét được tạo tự động theo quy tắc (điểm, thu nhập, tài khoản, chất lượng dữ liệu) – chỉ mang tính tham khảo.</footer>
 </main>
 
@@ -237,6 +415,15 @@ document.querySelectorAll('.loc button').forEach(nut => nut.addEventListener('cl
     const dat = t.dataset.dat === '1';
     t.style.display = loc === 'tat_ca' || (loc === 'dat') === dat ? '' : 'none';
   });
+}));
+document.querySelectorAll('.nut_chep').forEach(nut => nut.addEventListener('click', () => {
+  const thu = nut.closest('.thu');
+  const chu = 'Tiêu đề: ' + thu.querySelector('.thu_td b').innerText + '\n\n' + thu.querySelector('.thu_nd').innerText;
+  const xong = () => { nut.textContent = 'Đã sao chép ✓'; nut.classList.add('da_chep');
+                        setTimeout(() => { nut.textContent = 'Sao chép nội dung'; nut.classList.remove('da_chep'); }, 2000); };
+  if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(chu).then(xong); }
+  else { const t = document.createElement('textarea'); t.value = chu; document.body.appendChild(t); t.select();
+         document.execCommand('copy'); t.remove(); xong(); }
 }));
 </script>
 </body></html>
