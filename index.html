@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Đánh giá tín dụng khách hàng – fintech_sample</title>
+<title>Đánh giá tín dụng khách hàng – fintech_sample – 01/01/2025 → 21/12/2026</title>
 <style>
 :root { --nen:#f4f6fb; --chu:#1d2433; --phu:#667085; --vien:#e3e7ef;
         --xs:#0e9f6e; --tot:#22b07d; --kha:#65c18c; --nguong:#e0a800; --rui_ro:#e5484d; --chinh:#3b5bdb; }
@@ -131,13 +131,21 @@ tr.muc_cao td { background:#fff5f5; }
 .playbook li { margin:6px 0; }
 .trong_diem .thu { background:#fff; color:var(--chu); }
 .thu.thu_nam { border-left-color:#1c7ed6; }
+.khung_tg { display:inline-block; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35);
+            padding:6px 14px; border-radius:999px; margin:0 0 10px !important; opacity:1 !important; }
+.spark { width:170px; height:40px; display:block; }
+.xh { display:inline-block; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700; white-space:nowrap; }
+.xh.cai_thien { background:#d3f9e2; color:#0b6b48; } .xh.on_dinh { background:#dbe7ff; color:#1e40af; }
+.xh.suy_giam { background:#ffe0e0; color:#a4161a; }
 .thu_nam .thu_nut button, .thu_nam .thu_nut a { border-color:#1c7ed6; color:#1c7ed6; }
 
 </style></head>
 <body>
 <header>
   <h1>Đánh giá tín dụng khách hàng</h1>
-  <p>Schema <b>fintech_sample</b> · Ngưỡng: CREDIT_SCORE &gt; 5 · Cập nhật 21/12/2026 · <a class="link_noel" href="#thu_nhap_diem">📊 Thu nhập × điểm</a> ·
+  <p class="khung_tg">🗓 Khung thời gian: <b>01/01/2025 → 21/12/2026</b></p>
+  <p>Schema <b>fintech_sample</b> · Ngưỡng: CREDIT_SCORE &gt; 5 · Tạo lúc 21/12/2026 ·
+     <a class="link_noel" href="#dien_bien">📈 Diễn biến</a> · <a class="link_noel" href="#thu_nhap_diem">📊 Thu nhập × điểm</a> ·
      <a class="link_noel" href="#chien_dich">🎄 Chiến dịch khách nữ</a> ·
      <a class="link_noel" href="#khung_nam">🎯 Khung trọng điểm khách nam</a></p>
 </header>
@@ -148,6 +156,19 @@ tr.muc_cao td { background:#fff5f5; }
     <div><small>Tỷ lệ đạt</small><b>50%</b></div>
     <div><small>Điểm trung bình</small><b>6.2</b></div>
     <div><small>Tổng số dư khách đạt</small><b style="font-size:22px">928.137 đ</b></div>
+  </section>
+  
+  <section id="dien_bien" class="khung">
+    <h2>Diễn biến tín dụng trong khung 01/01/2025 → 21/12/2026</h2>
+    <p class="phu">Mọi con số trên trang này là <b>giá trị hiệu lực</b>: lần ghi nhận cuối cùng của mỗi khách trong khung, không phải số hiện tại.
+       Cùng một khách có thể tốt ở năm này nhưng xấu đi ở năm sau, nên tư vấn luôn đi kèm khung thời gian.
+       Khách đang <b>suy giảm</b> sẽ không được mời thẻ tín dụng hay tăng hạn mức, dù điểm vẫn trên 5.</p>
+    <p><b>Cải thiện: 0 · Ổn định: 6 · Suy giảm: 0</b></p>
+    
+    <div class="cuon"><table class="bang">
+      <tr><th>Khách</th><th>Điểm theo thời gian</th><th>Điểm đầu → cuối</th><th>Thu nhập đầu → cuối</th><th>Xu hướng</th><th>Ghi nhận gần nhất</th><th>Cảnh báo</th></tr>
+      <tr><td><b>#3</b> chi.le</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,4.0" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="4.0" r="3.5" fill="#3b5bdb"/></svg></td><td>10 → <b>10</b><br><small>đỉnh 10</small></td><td>12.000.000 →<br><b>12.000.000 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr><td><b>#1</b> an.nguyen</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,7.2" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="7.2" r="3.5" fill="#3b5bdb"/></svg></td><td>9 → <b>9</b><br><small>đỉnh 9</small></td><td>15.000.000 →<br><b>15.000.000 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr><td><b>#2</b> binh.tran</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,10.4" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="10.4" r="3.5" fill="#3b5bdb"/></svg></td><td>8 → <b>8</b><br><small>đỉnh 8</small></td><td>25.000.000 →<br><b>25.000.000 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr><td><b>#4</b> dung.pham</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,20.0" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="20.0" r="3.5" fill="#3b5bdb"/></svg></td><td>5 → <b>5</b><br><small>đỉnh 5</small></td><td>40.000.000 →<br><b>40.000.000 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr><td><b>#5</b> em.vo</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,26.4" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="26.4" r="3.5" fill="#3b5bdb"/></svg></td><td>3 → <b>3</b><br><small>đỉnh 3</small></td><td>9.000.000 →<br><b>9.000.000 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr><td><b>#6</b> teo</td><td><svg viewBox="0 0 170 40" class="spark"><line x1="4" x2="166" y1="20.0" y2="20.0" stroke="#adb5bd" stroke-dasharray="3 3"/><polyline points="166.0,29.6" fill="none" stroke="#3b5bdb" stroke-width="2.5"/><circle cx="166.0" cy="29.6" r="3.5" fill="#3b5bdb"/></svg></td><td>2 → <b>2</b><br><small>đỉnh 2</small></td><td>2.235.533.443 →<br><b>2.235.533.443 đ</b></td><td><span class='xh on_dinh'>Ổn định</span></td><td>21/12/2026<br><small>1 lần ghi nhận</small></td><td>chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr>
+    </table></div>
   </section>
 
   <section class="khung">
@@ -176,6 +197,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang xs">Xuất sắc</span>
             <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="xs" style="width:100%"></i></div>
           <dl>
@@ -184,8 +206,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>12.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Hải Châu, Đà Nẵng</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 12.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 124.234 đ, trạng thái: pending.</li><li>Có tài khoản đang chờ duyệt.</li></ul></div>
-          
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Trong khung thời gian: điểm 10 → 10 (ổn định), thu nhập 12.000.000 → 12.000.000 đ.</li><li>Thu nhập 12.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 124.234 đ, trạng thái: pending.</li><li>Có tài khoản đang chờ duyệt.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article>
         <article class="the dat" data-dat="1">
           <div class="dau">
@@ -199,6 +221,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang xs">Xuất sắc</span>
             <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="xs" style="width:90%"></i></div>
           <dl>
@@ -207,8 +230,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>15.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Quận 1, TP.HCM</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Thu nhập 15.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 678.903 đ, trạng thái: active.</li></ul></div>
-          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: ngày đăng ký tài khoản trước ngày sinh</div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Lịch sử tín dụng rất tốt, có thể ưu tiên duyệt hạn mức cao và lãi suất ưu đãi.</li><li>Trong khung thời gian: điểm 9 → 9 (ổn định), thu nhập 15.000.000 → 15.000.000 đ.</li><li>Thu nhập 15.000.000 đ/tháng, ở mức trung bình.</li><li>1 tài khoản, tổng số dư 678.903 đ, trạng thái: active.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: ngày đăng ký tài khoản trước ngày sinh; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article>
         <article class="the dat" data-dat="1">
           <div class="dau">
@@ -222,6 +245,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang tot">Tốt</span>
             <span class="huy_hieu">★ CREDIT SCORE &gt; 5</span>
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="tot" style="width:80%"></i></div>
           <dl>
@@ -230,8 +254,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>25.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Cầu Giấy, Hà Nội</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Tín dụng tốt, đủ điều kiện duyệt vay thông thường.</li><li>Thu nhập 25.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 125.000 đ, trạng thái: active.</li></ul></div>
-          
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Tín dụng tốt, đủ điều kiện duyệt vay thông thường.</li><li>Trong khung thời gian: điểm 8 → 8 (ổn định), thu nhập 25.000.000 → 25.000.000 đ.</li><li>Thu nhập 25.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 125.000 đ, trạng thái: active.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article>
         <article class="the khong_dat" data-dat="0">
           <div class="dau">
@@ -245,6 +269,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang nguong">Ngưỡng</span>
             
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="nguong" style="width:50%"></i></div>
           <dl>
@@ -253,8 +278,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>40.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Ninh Kiều, Cần Thơ</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Đúng ngưỡng 5 điểm, chưa đạt yêu cầu &gt; 5; cần thêm hồ sơ chứng minh khả năng trả nợ.</li><li>Thu nhập 40.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 1.234.556 đ, trạng thái: close.</li><li>Có tài khoản đã đóng – nên kiểm tra lý do.</li></ul></div>
-          
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Đúng ngưỡng 5 điểm, chưa đạt yêu cầu &gt; 5; cần thêm hồ sơ chứng minh khả năng trả nợ.</li><li>Trong khung thời gian: điểm 5 → 5 (ổn định), thu nhập 40.000.000 → 40.000.000 đ.</li><li>Thu nhập 40.000.000 đ/tháng, khả năng trả nợ tốt.</li><li>1 tài khoản, tổng số dư 1.234.556 đ, trạng thái: close.</li><li>Có tài khoản đã đóng – nên kiểm tra lý do.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article>
         <article class="the khong_dat" data-dat="0">
           <div class="dau">
@@ -268,6 +293,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang rui_ro">Rủi ro</span>
             
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="rui_ro" style="width:30%"></i></div>
           <dl>
@@ -276,8 +302,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>9.000.000 đ</dd>
             <dt>Địa chỉ</dt><dd>Thủ Đức, TP.HCM</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập 9.000.000 đ/tháng, khá thấp so với nghĩa vụ trả nợ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
-          
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Trong khung thời gian: điểm 3 → 3 (ổn định), thu nhập 9.000.000 → 9.000.000 đ.</li><li>Thu nhập 9.000.000 đ/tháng, khá thấp so với nghĩa vụ trả nợ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article>
         <article class="the khong_dat" data-dat="0">
           <div class="dau">
@@ -291,6 +317,7 @@ tr.muc_cao td { background:#fff5f5; }
           <div class="nhan">
             <span class="hang rui_ro">Rủi ro</span>
             
+            <span class="xh on_dinh">▬ Ổn định</span>
           </div>
           <div class="thanh"><i class="rui_ro" style="width:20%"></i></div>
           <dl>
@@ -299,8 +326,8 @@ tr.muc_cao td { background:#fff5f5; }
             <dt>Thu nhập</dt><dd>2.235.533.443 đ</dd>
             <dt>Địa chỉ</dt><dd>phường an khánh</dd>
           </dl>
-          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Thu nhập khai báo 2.235.533.443 đ/tháng, cao bất thường – cần xác minh chứng từ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
-          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</div>
+          <div class="nhan_xet"><b>Nhận xét</b><ul><li>Điểm thấp, rủi ro cao; nên từ chối hoặc yêu cầu tài sản bảo đảm.</li><li>Trong khung thời gian: điểm 2 → 2 (ổn định), thu nhập 2.235.533.443 → 2.235.533.443 đ.</li><li>Thu nhập khai báo 2.235.533.443 đ/tháng, cao bất thường – cần xác minh chứng từ.</li><li>Chưa có tài khoản tại hệ thống.</li></ul></div>
+          <div class="canh_bao">⚠ Dữ liệu cần kiểm tra: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
         </article></section>
   
   <section id="thu_nhap_diem" class="khung">
@@ -312,7 +339,7 @@ tr.muc_cao td { background:#fff5f5; }
     <h3>Tư vấn theo từng khách hàng</h3>
     <div class="cuon"><table class="bang">
       <tr><th>Khách</th><th>Giới tính</th><th>Thu nhập / nhóm</th><th>Điểm</th><th>Nhóm</th><th>Tư vấn cho nhân viên</th></tr>
-      <tr><td><b>#3</b> chi.le</td><td>Nữ</td><td>12.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>10</b>/10</td><td><span class='nhom uy_tin'>Uy tín, thu nhập hạn chế</span></td><td>Trả nợ tốt nhưng thu nhập còn hạn chế. Giữ hạn mức thận trọng, tối đa khoảng 24.000.000 đ; ưu tiên thẻ hoàn tiền kèm tiết kiệm tích lũy để tăng năng lực tài chính.</td></tr><tr><td><b>#1</b> an.nguyen</td><td>Nữ</td><td>15.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>9</b>/10</td><td><span class='nhom uy_tin'>Uy tín, thu nhập hạn chế</span></td><td>Trả nợ tốt nhưng thu nhập còn hạn chế. Giữ hạn mức thận trọng, tối đa khoảng 30.000.000 đ; ưu tiên thẻ hoàn tiền kèm tiết kiệm tích lũy để tăng năng lực tài chính.</td></tr><tr><td><b>#2</b> binh.tran</td><td>Nam</td><td>25.000.000 đ<br><small>Khá – cao (20–100 tr)</small></td><td><b>8</b>/10</td><td><span class='nhom uu_tien'>Ưu tiên</span></td><td>Thu nhập tốt và lịch sử tín dụng tốt. Đề xuất sản phẩm cao cấp (thẻ hạn mức cao, vay mua xe/nhà), giao chuyên viên chăm sóc riêng.</td></tr><tr><td><b>#4</b> dung.pham</td><td>Nam</td><td>40.000.000 đ<br><small>Khá – cao (20–100 tr)</small></td><td><b>5</b>/10</td><td><span class='nhom tiem_nang'>Tiềm năng cần cải thiện</span></td><td>Thu nhập cao nhưng điểm tín dụng chưa tốt. Tìm hiểu nguyên nhân (nợ quá hạn, ít lịch sử vay); đề xuất thẻ bảo đảm bằng tiền gửi để xây dựng lại điểm, đánh giá lại sau 6 tháng.</td></tr><tr><td><b>#5</b> em.vo</td><td>Nữ</td><td>9.000.000 đ<br><small>Thấp (&lt; 10 tr)</small></td><td><b>3</b>/10</td><td><span class='nhom rui_ro_cao'>Rủi ro cao</span></td><td>Thu nhập thấp và điểm thấp. Không chủ động mời vay; tư vấn tiết kiệm định kỳ và quản lý chi tiêu.</td></tr><tr><td><b>#6</b> teo</td><td>NỮ</td><td>2.235.533.443 đ<br><small>Bất thường (≥ 100 tr)</small></td><td><b>2</b>/10</td><td><span class='nhom xac_minh'>Cần xác minh thu nhập</span></td><td>Thu nhập khai báo cao bất thường so với mặt bằng. Yêu cầu chứng từ (sao kê lương, hợp đồng lao động) trước mọi đề xuất tín dụng; điểm hiện tại 2/10.</td></tr>
+      <tr><td><b>#3</b> chi.le</td><td>Nữ</td><td>12.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>10</b>/10</td><td><span class='nhom uy_tin'>Uy tín, thu nhập hạn chế</span></td><td>Trả nợ tốt nhưng thu nhập còn hạn chế. Giữ hạn mức thận trọng, tối đa khoảng 24.000.000 đ; ưu tiên thẻ hoàn tiền kèm tiết kiệm tích lũy để tăng năng lực tài chính. Trong khung thời gian: điểm 10 → 10 (ổn định), thu nhập 12.000.000 → 12.000.000 đ.</td></tr><tr><td><b>#1</b> an.nguyen</td><td>Nữ</td><td>15.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>9</b>/10</td><td><span class='nhom uy_tin'>Uy tín, thu nhập hạn chế</span></td><td>Trả nợ tốt nhưng thu nhập còn hạn chế. Giữ hạn mức thận trọng, tối đa khoảng 30.000.000 đ; ưu tiên thẻ hoàn tiền kèm tiết kiệm tích lũy để tăng năng lực tài chính. Trong khung thời gian: điểm 9 → 9 (ổn định), thu nhập 15.000.000 → 15.000.000 đ.</td></tr><tr><td><b>#2</b> binh.tran</td><td>Nam</td><td>25.000.000 đ<br><small>Khá – cao (20–100 tr)</small></td><td><b>8</b>/10</td><td><span class='nhom uu_tien'>Ưu tiên</span></td><td>Thu nhập tốt và lịch sử tín dụng tốt. Đề xuất sản phẩm cao cấp (thẻ hạn mức cao, vay mua xe/nhà), giao chuyên viên chăm sóc riêng. Trong khung thời gian: điểm 8 → 8 (ổn định), thu nhập 25.000.000 → 25.000.000 đ.</td></tr><tr><td><b>#4</b> dung.pham</td><td>Nam</td><td>40.000.000 đ<br><small>Khá – cao (20–100 tr)</small></td><td><b>5</b>/10</td><td><span class='nhom tiem_nang'>Tiềm năng cần cải thiện</span></td><td>Thu nhập cao nhưng điểm tín dụng chưa tốt. Tìm hiểu nguyên nhân (nợ quá hạn, ít lịch sử vay); đề xuất thẻ bảo đảm bằng tiền gửi để xây dựng lại điểm, đánh giá lại sau 6 tháng. Trong khung thời gian: điểm 5 → 5 (ổn định), thu nhập 40.000.000 → 40.000.000 đ.</td></tr><tr><td><b>#5</b> em.vo</td><td>Nữ</td><td>9.000.000 đ<br><small>Thấp (&lt; 10 tr)</small></td><td><b>3</b>/10</td><td><span class='nhom rui_ro_cao'>Rủi ro cao</span></td><td>Thu nhập thấp và điểm thấp. Không chủ động mời vay; tư vấn tiết kiệm định kỳ và quản lý chi tiêu. Trong khung thời gian: điểm 3 → 3 (ổn định), thu nhập 9.000.000 → 9.000.000 đ.</td></tr><tr><td><b>#6</b> teo</td><td>NỮ</td><td>2.235.533.443 đ<br><small>Bất thường (≥ 100 tr)</small></td><td><b>2</b>/10</td><td><span class='nhom xac_minh'>Cần xác minh thu nhập</span></td><td>Thu nhập khai báo cao bất thường so với mặt bằng. Yêu cầu chứng từ (sao kê lương, hợp đồng lao động) trước mọi đề xuất tín dụng; điểm hiện tại 2/10. Trong khung thời gian: điểm 2 → 2 (ổn định), thu nhập 2.235.533.443 → 2.235.533.443 đ.</td></tr>
     </table></div>
   </section>
   
@@ -332,7 +359,7 @@ tr.muc_cao td { background:#fff5f5; }
        Khách điểm cao nhưng thu nhập dưới 20 triệu vẫn được mời thẻ, nhưng hạn mức giữ tối đa 2 tháng thu nhập.</p>
     <div class="cuon"><table class="bang">
       <tr><th>Khách</th><th>Thu nhập / nhóm</th><th>Điểm</th><th>Mức chú ý</th><th>Lý do & lưu ý</th></tr>
-      <tr class='muc_cao'><td><b>#5</b> em.vo</td><td>9.000.000 đ<br><small>Thấp (&lt; 10 tr)</small></td><td><b>3</b>/10</td><td><span class='muc muc_cao'>Cao</span></td><td>thu nhập thấp 9.000.000 đ/tháng; điểm tín dụng 3 ≤ 5</td></tr><tr class='muc_tb'><td><b>#3</b> chi.le</td><td>12.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>10</b>/10</td><td><span class='muc muc_tb'>Trung bình</span></td><td>điểm tốt nhưng thu nhập 12.000.000 đ – giữ hạn mức thẻ ≤ 24.000.000 đ</td></tr><tr class='muc_tb'><td><b>#1</b> an.nguyen</td><td>15.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>9</b>/10</td><td><span class='muc muc_tb'>Trung bình</span></td><td>điểm tốt nhưng thu nhập 15.000.000 đ – giữ hạn mức thẻ ≤ 30.000.000 đ; ngày đăng ký tài khoản trước ngày sinh</td></tr><tr class='muc_cao'><td><b>#6</b> teo</td><td>2.235.533.443 đ<br><small>Bất thường (≥ 100 tr)</small></td><td><b>2</b>/10</td><td><span class='muc muc_cao'>Cao</span></td><td>thu nhập khai báo 2.235.533.443 đ/tháng – bất thường, phải xác minh; điểm tín dụng 2 ≤ 5; CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</td></tr>
+      <tr class='muc_cao'><td><b>#5</b> em.vo</td><td>9.000.000 đ<br><small>Thấp (&lt; 10 tr)</small></td><td><b>3</b>/10</td><td><span class='muc muc_cao'>Cao</span></td><td>thu nhập thấp 9.000.000 đ/tháng; điểm tín dụng 3 ≤ 5; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr class='muc_tb'><td><b>#3</b> chi.le</td><td>12.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>10</b>/10</td><td><span class='muc muc_tb'>Trung bình</span></td><td>điểm tốt nhưng thu nhập 12.000.000 đ – giữ hạn mức thẻ ≤ 24.000.000 đ; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr class='muc_tb'><td><b>#1</b> an.nguyen</td><td>15.000.000 đ<br><small>Trung bình (10–20 tr)</small></td><td><b>9</b>/10</td><td><span class='muc muc_tb'>Trung bình</span></td><td>điểm tốt nhưng thu nhập 15.000.000 đ – giữ hạn mức thẻ ≤ 30.000.000 đ; ngày đăng ký tài khoản trước ngày sinh; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr><tr class='muc_cao'><td><b>#6</b> teo</td><td>2.235.533.443 đ<br><small>Bất thường (≥ 100 tr)</small></td><td><b>2</b>/10</td><td><span class='muc muc_cao'>Cao</span></td><td>thu nhập khai báo 2.235.533.443 đ/tháng – bất thường, phải xác minh; điểm tín dụng 2 ≤ 5; CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</td></tr>
     </table></div>
   </section>
   <section class="khung">
@@ -344,7 +371,7 @@ tr.muc_cao td { background:#fff5f5; }
             <div><small>Gửi đến</small><b>chi.le@gmail.com</b> · Khách #3 · 10 điểm</div>
             <span class="hang xs">Mời đủ gói · có thẻ Rose</span>
           </div>
-          
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
           <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel dành riêng cho chị: hoàn tiền 15% khi mua sắm và lãi suất tiết kiệm cộng thêm</b></div>
           <pre class="thu_nd">Kính gửi chị,
 
@@ -380,7 +407,7 @@ Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi su�
             <div><small>Gửi đến</small><b>an.nguyen@gmail.com</b> · Khách #1 · 9 điểm</div>
             <span class="hang xs">Mời đủ gói · có thẻ Rose</span>
           </div>
-          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: ngày đăng ký tài khoản trước ngày sinh</div>
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: ngày đăng ký tài khoản trước ngày sinh; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
           <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel dành riêng cho chị: hoàn tiền 15% khi mua sắm và lãi suất tiết kiệm cộng thêm</b></div>
           <pre class="thu_nd">Kính gửi chị,
 
@@ -416,7 +443,7 @@ Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi su�
             <div><small>Gửi đến</small><b>em.vo@gmail.com</b> · Khách #5 · 3 điểm</div>
             <span class="hang nguong">Không mời thẻ tín dụng (điểm ≤ 5)</span>
           </div>
-          
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
           <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel cho chị: tiết kiệm lãi suất cộng thêm 0,5% và bảo hiểm sức khỏe miễn phí</b></div>
           <pre class="thu_nd">Kính gửi chị,
 
@@ -450,7 +477,7 @@ Lưu ý: Ưu đãi áp dụng đến 31/12/2026. Hạn mức thẻ và lãi su�
             <div><small>Gửi đến</small><b>teo@gmail.com</b> · Khách #6 · 2 điểm</div>
             <span class="hang nguong">Không mời thẻ tín dụng (điểm ≤ 5)</span>
           </div>
-          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ</div>
+          <div class="canh_bao">⚠ Kiểm tra dữ liệu trước khi gửi: CCCD có 11 ký tự (phải đủ 12 số); năm sinh 9882 không hợp lệ; chỉ có 1 lần ghi nhận trong khung – chưa đủ để đánh giá xu hướng</div>
           <div class="thu_td"><small>Tiêu đề</small><b>🎄 Quà Noel cho chị: tiết kiệm lãi suất cộng thêm 0,5% và bảo hiểm sức khỏe miễn phí</b></div>
           <pre class="thu_nd">Kính gửi chị,
 
